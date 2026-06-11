@@ -1,0 +1,653 @@
+========================================
+START FACE SEARCH
+Selfie path: C:\xampp\htdocs\photofinder\storage\app/public/selfies/tfwejbAdnBneu9Djk4EZFXrrKtPVkB9recyLaJ5c.jpg
+Folder path: C:\xampp\htdocs\photofinder\storage\app/public/events/5/photos
+Event ID: 5
+Total files found: 15
+Files: ['0vbi5lb0wFhDmhZwJ1d3r1Qx9o0ENqXKcfjyHApl.jpg', '1hThUz3j3j3MgCtGDZF7sSuEmtvzE8exi8YYqQW7.jpg', '46BLX1NtSS3seJrWS0wihrgXENzGqiH9FpGr2qsD.jpg', 'btC56gFOMx6Cc8Kc1YsaCuPlrbhCDFSansdXYHLY.jpg', 'BUUHPLXrMxs3hqfpq3UpaxPHrMf4dP8Dj5SaUBW2.jpg', 'GJLvbn1VfBmqxFDOeSNg8EzB2yPfZ1VaQTJZO78u.jpg', 'gXEFWkXUkmNCoS9tyhJfhFsM36mEGKa7WlZKHvfO.jpg', 'HSd1IDTM7E66z8mzvpcBTAbTm9NIi6jDhpAQNdgo.jpg', 'LeJlq8ycyzUsI2k0gCPDO1r6MZJv90GX2gQ45596.jpg', 'mffT7Eb4UT70FaonQl2XubqnH2KwLfRA6SDGh0qO.jpg', 'nYBJH4YqckoB7mg5JIOaZQfkoEIU4hbVau2SzjWZ.jpg', 'tDse8aDVyH1rxfXBTknJ9Z2O3WToga50HwnzZ25Z.jpg', 'xcvzssNfgjBOoMR0MmdmDcIC138kucZeR5VJk69z.jpg', 'yLde4nDqCOAbrbJkcPk9ZgI00klRSNRu6EzRZW4p.jpg', 'ztlaWkbJJmUdkf7CJMAFQk5p2bEWYRKmoK1u2a2u.jpg']
+----------------------------------------
+Checking file: 0vbi5lb0wFhDmhZwJ1d3r1Qx9o0ENqXKcfjyHApl.jpg
+Photo path: C:\xampp\htdocs\photofinder\storage\app/public/events/5/photos\0vbi5lb0wFhDmhZwJ1d3r1Qx9o0ENqXKcfjyHApl.jpg
+ERROR checking 0vbi5lb0wFhDmhZwJ1d3r1Qx9o0ENqXKcfjyHApl.jpg: ⛓️‍💥 An exception occurred while downloading vgg_face_weights.h5 from https://github.com/serengil/deepface_models/releases/download/v1.0/vgg_face_weights.h5. Consider downloading it manually to C:\Users\LENOVO\.deepface\weights\vgg_face_weights.h5.
+----------------------------------------
+Checking file: 1hThUz3j3j3MgCtGDZF7sSuEmtvzE8exi8YYqQW7.jpg
+Photo path: C:\xampp\htdocs\photofinder\storage\app/public/events/5/photos\1hThUz3j3j3MgCtGDZF7sSuEmtvzE8exi8YYqQW7.jpg
+ERROR checking 1hThUz3j3j3MgCtGDZF7sSuEmtvzE8exi8YYqQW7.jpg: ⛓️‍💥 An exception occurred while downloading vgg_face_weights.h5 from https://github.com/serengil/deepface_models/releases/download/v1.0/vgg_face_weights.h5. Consider downloading it manually to C:\Users\LENOVO\.deepface\weights\vgg_face_weights.h5.
+----------------------------------------
+Checking file: 46BLX1NtSS3seJrWS0wihrgXENzGqiH9FpGr2qsD.jpg
+Photo path: C:\xampp\htdocs\photofinder\storage\app/public/events/5/photos\46BLX1NtSS3seJrWS0wihrgXENzGqiH9FpGr2qsD.jpg
+ERROR checking 46BLX1NtSS3seJrWS0wihrgXENzGqiH9FpGr2qsD.jpg: ⛓️‍💥 An exception occurred while downloading vgg_face_weights.h5 from https://github.com/serengil/deepface_models/releases/download/v1.0/vgg_face_weights.h5. Consider downloading it manually to C:\Users\LENOVO\.deepface\weights\vgg_face_weights.h5.
+----------------------------------------
+Checking file: btC56gFOMx6Cc8Kc1YsaCuPlrbhCDFSansdXYHLY.jpg
+Photo path: C:\xampp\htdocs\photofinder\storage\app/public/events/5/photos\btC56gFOMx6Cc8Kc1YsaCuPlrbhCDFSansdXYHLY.jpg
+ERROR checking btC56gFOMx6Cc8Kc1YsaCuPlrbhCDFSansdXYHLY.jpg: ⛓️‍💥 An exception occurred while downloading vgg_face_weights.h5 from https://github.com/serengil/deepface_models/releases/download/v1.0/vgg_face_weights.h5. Consider downloading it manually to C:\Users\LENOVO\.deepface\weights\vgg_face_weights.h5.
+----------------------------------------
+Checking file: BUUHPLXrMxs3hqfpq3UpaxPHrMf4dP8Dj5SaUBW2.jpg
+Photo path: C:\xampp\htdocs\photofinder\storage\app/public/events/5/photos\BUUHPLXrMxs3hqfpq3UpaxPHrMf4dP8Dj5SaUBW2.jpg
+ERROR checking BUUHPLXrMxs3hqfpq3UpaxPHrMf4dP8Dj5SaUBW2.jpg: ⛓️‍💥 An exception occurred while downloading vgg_face_weights.h5 from https://github.com/serengil/deepface_models/releases/download/v1.0/vgg_face_weights.h5. Consider downloading it manually to C:\Users\LENOVO\.deepface\weights\vgg_face_weights.h5.
+----------------------------------------
+Checking file: GJLvbn1VfBmqxFDOeSNg8EzB2yPfZ1VaQTJZO78u.jpg
+Photo path: C:\xampp\htdocs\photofinder\storage\app/public/events/5/photos\GJLvbn1VfBmqxFDOeSNg8EzB2yPfZ1VaQTJZO78u.jpg
+ERROR checking GJLvbn1VfBmqxFDOeSNg8EzB2yPfZ1VaQTJZO78u.jpg: ⛓️‍💥 An exception occurred while downloading vgg_face_weights.h5 from https://github.com/serengil/deepface_models/releases/download/v1.0/vgg_face_weights.h5. Consider downloading it manually to C:\Users\LENOVO\.deepface\weights\vgg_face_weights.h5.
+----------------------------------------
+Checking file: gXEFWkXUkmNCoS9tyhJfhFsM36mEGKa7WlZKHvfO.jpg
+Photo path: C:\xampp\htdocs\photofinder\storage\app/public/events/5/photos\gXEFWkXUkmNCoS9tyhJfhFsM36mEGKa7WlZKHvfO.jpg
+ERROR checking gXEFWkXUkmNCoS9tyhJfhFsM36mEGKa7WlZKHvfO.jpg: ⛓️‍💥 An exception occurred while downloading vgg_face_weights.h5 from https://github.com/serengil/deepface_models/releases/download/v1.0/vgg_face_weights.h5. Consider downloading it manually to C:\Users\LENOVO\.deepface\weights\vgg_face_weights.h5.
+----------------------------------------
+Checking file: HSd1IDTM7E66z8mzvpcBTAbTm9NIi6jDhpAQNdgo.jpg
+Photo path: C:\xampp\htdocs\photofinder\storage\app/public/events/5/photos\HSd1IDTM7E66z8mzvpcBTAbTm9NIi6jDhpAQNdgo.jpg
+ERROR checking HSd1IDTM7E66z8mzvpcBTAbTm9NIi6jDhpAQNdgo.jpg: ⛓️‍💥 An exception occurred while downloading vgg_face_weights.h5 from https://github.com/serengil/deepface_models/releases/download/v1.0/vgg_face_weights.h5. Consider downloading it manually to C:\Users\LENOVO\.deepface\weights\vgg_face_weights.h5.
+----------------------------------------
+Checking file: LeJlq8ycyzUsI2k0gCPDO1r6MZJv90GX2gQ45596.jpg
+Photo path: C:\xampp\htdocs\photofinder\storage\app/public/events/5/photos\LeJlq8ycyzUsI2k0gCPDO1r6MZJv90GX2gQ45596.jpg
+ERROR checking LeJlq8ycyzUsI2k0gCPDO1r6MZJv90GX2gQ45596.jpg: ⛓️‍💥 An exception occurred while downloading vgg_face_weights.h5 from https://github.com/serengil/deepface_models/releases/download/v1.0/vgg_face_weights.h5. Consider downloading it manually to C:\Users\LENOVO\.deepface\weights\vgg_face_weights.h5.
+----------------------------------------
+Checking file: mffT7Eb4UT70FaonQl2XubqnH2KwLfRA6SDGh0qO.jpg
+Photo path: C:\xampp\htdocs\photofinder\storage\app/public/events/5/photos\mffT7Eb4UT70FaonQl2XubqnH2KwLfRA6SDGh0qO.jpg
+ERROR checking mffT7Eb4UT70FaonQl2XubqnH2KwLfRA6SDGh0qO.jpg: ⛓️‍💥 An exception occurred while downloading vgg_face_weights.h5 from https://github.com/serengil/deepface_models/releases/download/v1.0/vgg_face_weights.h5. Consider downloading it manually to C:\Users\LENOVO\.deepface\weights\vgg_face_weights.h5.
+----------------------------------------
+Checking file: nYBJH4YqckoB7mg5JIOaZQfkoEIU4hbVau2SzjWZ.jpg
+Photo path: C:\xampp\htdocs\photofinder\storage\app/public/events/5/photos\nYBJH4YqckoB7mg5JIOaZQfkoEIU4hbVau2SzjWZ.jpg
+ERROR checking nYBJH4YqckoB7mg5JIOaZQfkoEIU4hbVau2SzjWZ.jpg: ⛓️‍💥 An exception occurred while downloading vgg_face_weights.h5 from https://github.com/serengil/deepface_models/releases/download/v1.0/vgg_face_weights.h5. Consider downloading it manually to C:\Users\LENOVO\.deepface\weights\vgg_face_weights.h5.
+----------------------------------------
+Checking file: tDse8aDVyH1rxfXBTknJ9Z2O3WToga50HwnzZ25Z.jpg
+Photo path: C:\xampp\htdocs\photofinder\storage\app/public/events/5/photos\tDse8aDVyH1rxfXBTknJ9Z2O3WToga50HwnzZ25Z.jpg
+ERROR checking tDse8aDVyH1rxfXBTknJ9Z2O3WToga50HwnzZ25Z.jpg: ⛓️‍💥 An exception occurred while downloading vgg_face_weights.h5 from https://github.com/serengil/deepface_models/releases/download/v1.0/vgg_face_weights.h5. Consider downloading it manually to C:\Users\LENOVO\.deepface\weights\vgg_face_weights.h5.
+----------------------------------------
+Checking file: xcvzssNfgjBOoMR0MmdmDcIC138kucZeR5VJk69z.jpg
+Photo path: C:\xampp\htdocs\photofinder\storage\app/public/events/5/photos\xcvzssNfgjBOoMR0MmdmDcIC138kucZeR5VJk69z.jpg
+ERROR checking xcvzssNfgjBOoMR0MmdmDcIC138kucZeR5VJk69z.jpg: ⛓️‍💥 An exception occurred while downloading vgg_face_weights.h5 from https://github.com/serengil/deepface_models/releases/download/v1.0/vgg_face_weights.h5. Consider downloading it manually to C:\Users\LENOVO\.deepface\weights\vgg_face_weights.h5.
+----------------------------------------
+Checking file: yLde4nDqCOAbrbJkcPk9ZgI00klRSNRu6EzRZW4p.jpg
+Photo path: C:\xampp\htdocs\photofinder\storage\app/public/events/5/photos\yLde4nDqCOAbrbJkcPk9ZgI00klRSNRu6EzRZW4p.jpg
+ERROR checking yLde4nDqCOAbrbJkcPk9ZgI00klRSNRu6EzRZW4p.jpg: ⛓️‍💥 An exception occurred while downloading vgg_face_weights.h5 from https://github.com/serengil/deepface_models/releases/download/v1.0/vgg_face_weights.h5. Consider downloading it manually to C:\Users\LENOVO\.deepface\weights\vgg_face_weights.h5.
+----------------------------------------
+Checking file: ztlaWkbJJmUdkf7CJMAFQk5p2bEWYRKmoK1u2a2u.jpg
+Photo path: C:\xampp\htdocs\photofinder\storage\app/public/events/5/photos\ztlaWkbJJmUdkf7CJMAFQk5p2bEWYRKmoK1u2a2u.jpg
+ERROR checking ztlaWkbJJmUdkf7CJMAFQk5p2bEWYRKmoK1u2a2u.jpg: ⛓️‍💥 An exception occurred while downloading vgg_face_weights.h5 from https://github.com/serengil/deepface_models/releases/download/v1.0/vgg_face_weights.h5. Consider downloading it manually to C:\Users\LENOVO\.deepface\weights\vgg_face_weights.h5.
+Matched files: []
+END FACE SEARCH
+========================================
+========================================
+START FACE SEARCH
+Selfie path: C:\xampp\htdocs\photofinder\storage\app/public/selfies/YcE3qWFX2E4o2ollTuaC0HvyiA2Scu1iz0IkfD1Q.jpg
+Folder path: C:\xampp\htdocs\photofinder\storage\app/public/events/5/photos
+Event ID: 5
+Total files found: 15
+Files: ['0vbi5lb0wFhDmhZwJ1d3r1Qx9o0ENqXKcfjyHApl.jpg', '1hThUz3j3j3MgCtGDZF7sSuEmtvzE8exi8YYqQW7.jpg', '46BLX1NtSS3seJrWS0wihrgXENzGqiH9FpGr2qsD.jpg', 'btC56gFOMx6Cc8Kc1YsaCuPlrbhCDFSansdXYHLY.jpg', 'BUUHPLXrMxs3hqfpq3UpaxPHrMf4dP8Dj5SaUBW2.jpg', 'GJLvbn1VfBmqxFDOeSNg8EzB2yPfZ1VaQTJZO78u.jpg', 'gXEFWkXUkmNCoS9tyhJfhFsM36mEGKa7WlZKHvfO.jpg', 'HSd1IDTM7E66z8mzvpcBTAbTm9NIi6jDhpAQNdgo.jpg', 'LeJlq8ycyzUsI2k0gCPDO1r6MZJv90GX2gQ45596.jpg', 'mffT7Eb4UT70FaonQl2XubqnH2KwLfRA6SDGh0qO.jpg', 'nYBJH4YqckoB7mg5JIOaZQfkoEIU4hbVau2SzjWZ.jpg', 'tDse8aDVyH1rxfXBTknJ9Z2O3WToga50HwnzZ25Z.jpg', 'xcvzssNfgjBOoMR0MmdmDcIC138kucZeR5VJk69z.jpg', 'yLde4nDqCOAbrbJkcPk9ZgI00klRSNRu6EzRZW4p.jpg', 'ztlaWkbJJmUdkf7CJMAFQk5p2bEWYRKmoK1u2a2u.jpg']
+----------------------------------------
+Checking file: 0vbi5lb0wFhDmhZwJ1d3r1Qx9o0ENqXKcfjyHApl.jpg
+Photo path: C:\xampp\htdocs\photofinder\storage\app/public/events/5/photos\0vbi5lb0wFhDmhZwJ1d3r1Qx9o0ENqXKcfjyHApl.jpg
+ERROR checking 0vbi5lb0wFhDmhZwJ1d3r1Qx9o0ENqXKcfjyHApl.jpg: ⛓️‍💥 An exception occurred while downloading vgg_face_weights.h5 from https://github.com/serengil/deepface_models/releases/download/v1.0/vgg_face_weights.h5. Consider downloading it manually to C:\Users\LENOVO\.deepface\weights\vgg_face_weights.h5.
+----------------------------------------
+Checking file: 1hThUz3j3j3MgCtGDZF7sSuEmtvzE8exi8YYqQW7.jpg
+Photo path: C:\xampp\htdocs\photofinder\storage\app/public/events/5/photos\1hThUz3j3j3MgCtGDZF7sSuEmtvzE8exi8YYqQW7.jpg
+ERROR checking 1hThUz3j3j3MgCtGDZF7sSuEmtvzE8exi8YYqQW7.jpg: ⛓️‍💥 An exception occurred while downloading vgg_face_weights.h5 from https://github.com/serengil/deepface_models/releases/download/v1.0/vgg_face_weights.h5. Consider downloading it manually to C:\Users\LENOVO\.deepface\weights\vgg_face_weights.h5.
+----------------------------------------
+Checking file: 46BLX1NtSS3seJrWS0wihrgXENzGqiH9FpGr2qsD.jpg
+Photo path: C:\xampp\htdocs\photofinder\storage\app/public/events/5/photos\46BLX1NtSS3seJrWS0wihrgXENzGqiH9FpGr2qsD.jpg
+ERROR checking 46BLX1NtSS3seJrWS0wihrgXENzGqiH9FpGr2qsD.jpg: ⛓️‍💥 An exception occurred while downloading vgg_face_weights.h5 from https://github.com/serengil/deepface_models/releases/download/v1.0/vgg_face_weights.h5. Consider downloading it manually to C:\Users\LENOVO\.deepface\weights\vgg_face_weights.h5.
+----------------------------------------
+Checking file: btC56gFOMx6Cc8Kc1YsaCuPlrbhCDFSansdXYHLY.jpg
+Photo path: C:\xampp\htdocs\photofinder\storage\app/public/events/5/photos\btC56gFOMx6Cc8Kc1YsaCuPlrbhCDFSansdXYHLY.jpg
+ERROR checking btC56gFOMx6Cc8Kc1YsaCuPlrbhCDFSansdXYHLY.jpg: ⛓️‍💥 An exception occurred while downloading vgg_face_weights.h5 from https://github.com/serengil/deepface_models/releases/download/v1.0/vgg_face_weights.h5. Consider downloading it manually to C:\Users\LENOVO\.deepface\weights\vgg_face_weights.h5.
+----------------------------------------
+Checking file: BUUHPLXrMxs3hqfpq3UpaxPHrMf4dP8Dj5SaUBW2.jpg
+Photo path: C:\xampp\htdocs\photofinder\storage\app/public/events/5/photos\BUUHPLXrMxs3hqfpq3UpaxPHrMf4dP8Dj5SaUBW2.jpg
+ERROR checking BUUHPLXrMxs3hqfpq3UpaxPHrMf4dP8Dj5SaUBW2.jpg: ⛓️‍💥 An exception occurred while downloading vgg_face_weights.h5 from https://github.com/serengil/deepface_models/releases/download/v1.0/vgg_face_weights.h5. Consider downloading it manually to C:\Users\LENOVO\.deepface\weights\vgg_face_weights.h5.
+----------------------------------------
+Checking file: GJLvbn1VfBmqxFDOeSNg8EzB2yPfZ1VaQTJZO78u.jpg
+Photo path: C:\xampp\htdocs\photofinder\storage\app/public/events/5/photos\GJLvbn1VfBmqxFDOeSNg8EzB2yPfZ1VaQTJZO78u.jpg
+ERROR checking GJLvbn1VfBmqxFDOeSNg8EzB2yPfZ1VaQTJZO78u.jpg: ⛓️‍💥 An exception occurred while downloading vgg_face_weights.h5 from https://github.com/serengil/deepface_models/releases/download/v1.0/vgg_face_weights.h5. Consider downloading it manually to C:\Users\LENOVO\.deepface\weights\vgg_face_weights.h5.
+----------------------------------------
+Checking file: gXEFWkXUkmNCoS9tyhJfhFsM36mEGKa7WlZKHvfO.jpg
+Photo path: C:\xampp\htdocs\photofinder\storage\app/public/events/5/photos\gXEFWkXUkmNCoS9tyhJfhFsM36mEGKa7WlZKHvfO.jpg
+ERROR checking gXEFWkXUkmNCoS9tyhJfhFsM36mEGKa7WlZKHvfO.jpg: ⛓️‍💥 An exception occurred while downloading vgg_face_weights.h5 from https://github.com/serengil/deepface_models/releases/download/v1.0/vgg_face_weights.h5. Consider downloading it manually to C:\Users\LENOVO\.deepface\weights\vgg_face_weights.h5.
+----------------------------------------
+Checking file: HSd1IDTM7E66z8mzvpcBTAbTm9NIi6jDhpAQNdgo.jpg
+Photo path: C:\xampp\htdocs\photofinder\storage\app/public/events/5/photos\HSd1IDTM7E66z8mzvpcBTAbTm9NIi6jDhpAQNdgo.jpg
+ERROR checking HSd1IDTM7E66z8mzvpcBTAbTm9NIi6jDhpAQNdgo.jpg: ⛓️‍💥 An exception occurred while downloading vgg_face_weights.h5 from https://github.com/serengil/deepface_models/releases/download/v1.0/vgg_face_weights.h5. Consider downloading it manually to C:\Users\LENOVO\.deepface\weights\vgg_face_weights.h5.
+----------------------------------------
+Checking file: LeJlq8ycyzUsI2k0gCPDO1r6MZJv90GX2gQ45596.jpg
+Photo path: C:\xampp\htdocs\photofinder\storage\app/public/events/5/photos\LeJlq8ycyzUsI2k0gCPDO1r6MZJv90GX2gQ45596.jpg
+ERROR checking LeJlq8ycyzUsI2k0gCPDO1r6MZJv90GX2gQ45596.jpg: ⛓️‍💥 An exception occurred while downloading vgg_face_weights.h5 from https://github.com/serengil/deepface_models/releases/download/v1.0/vgg_face_weights.h5. Consider downloading it manually to C:\Users\LENOVO\.deepface\weights\vgg_face_weights.h5.
+----------------------------------------
+Checking file: mffT7Eb4UT70FaonQl2XubqnH2KwLfRA6SDGh0qO.jpg
+Photo path: C:\xampp\htdocs\photofinder\storage\app/public/events/5/photos\mffT7Eb4UT70FaonQl2XubqnH2KwLfRA6SDGh0qO.jpg
+ERROR checking mffT7Eb4UT70FaonQl2XubqnH2KwLfRA6SDGh0qO.jpg: ⛓️‍💥 An exception occurred while downloading vgg_face_weights.h5 from https://github.com/serengil/deepface_models/releases/download/v1.0/vgg_face_weights.h5. Consider downloading it manually to C:\Users\LENOVO\.deepface\weights\vgg_face_weights.h5.
+----------------------------------------
+Checking file: nYBJH4YqckoB7mg5JIOaZQfkoEIU4hbVau2SzjWZ.jpg
+Photo path: C:\xampp\htdocs\photofinder\storage\app/public/events/5/photos\nYBJH4YqckoB7mg5JIOaZQfkoEIU4hbVau2SzjWZ.jpg
+ERROR checking nYBJH4YqckoB7mg5JIOaZQfkoEIU4hbVau2SzjWZ.jpg: ⛓️‍💥 An exception occurred while downloading vgg_face_weights.h5 from https://github.com/serengil/deepface_models/releases/download/v1.0/vgg_face_weights.h5. Consider downloading it manually to C:\Users\LENOVO\.deepface\weights\vgg_face_weights.h5.
+----------------------------------------
+Checking file: tDse8aDVyH1rxfXBTknJ9Z2O3WToga50HwnzZ25Z.jpg
+Photo path: C:\xampp\htdocs\photofinder\storage\app/public/events/5/photos\tDse8aDVyH1rxfXBTknJ9Z2O3WToga50HwnzZ25Z.jpg
+ERROR checking tDse8aDVyH1rxfXBTknJ9Z2O3WToga50HwnzZ25Z.jpg: ⛓️‍💥 An exception occurred while downloading vgg_face_weights.h5 from https://github.com/serengil/deepface_models/releases/download/v1.0/vgg_face_weights.h5. Consider downloading it manually to C:\Users\LENOVO\.deepface\weights\vgg_face_weights.h5.
+----------------------------------------
+Checking file: xcvzssNfgjBOoMR0MmdmDcIC138kucZeR5VJk69z.jpg
+Photo path: C:\xampp\htdocs\photofinder\storage\app/public/events/5/photos\xcvzssNfgjBOoMR0MmdmDcIC138kucZeR5VJk69z.jpg
+ERROR checking xcvzssNfgjBOoMR0MmdmDcIC138kucZeR5VJk69z.jpg: ⛓️‍💥 An exception occurred while downloading vgg_face_weights.h5 from https://github.com/serengil/deepface_models/releases/download/v1.0/vgg_face_weights.h5. Consider downloading it manually to C:\Users\LENOVO\.deepface\weights\vgg_face_weights.h5.
+----------------------------------------
+Checking file: yLde4nDqCOAbrbJkcPk9ZgI00klRSNRu6EzRZW4p.jpg
+Photo path: C:\xampp\htdocs\photofinder\storage\app/public/events/5/photos\yLde4nDqCOAbrbJkcPk9ZgI00klRSNRu6EzRZW4p.jpg
+ERROR checking yLde4nDqCOAbrbJkcPk9ZgI00klRSNRu6EzRZW4p.jpg: ⛓️‍💥 An exception occurred while downloading vgg_face_weights.h5 from https://github.com/serengil/deepface_models/releases/download/v1.0/vgg_face_weights.h5. Consider downloading it manually to C:\Users\LENOVO\.deepface\weights\vgg_face_weights.h5.
+----------------------------------------
+Checking file: ztlaWkbJJmUdkf7CJMAFQk5p2bEWYRKmoK1u2a2u.jpg
+Photo path: C:\xampp\htdocs\photofinder\storage\app/public/events/5/photos\ztlaWkbJJmUdkf7CJMAFQk5p2bEWYRKmoK1u2a2u.jpg
+ERROR checking ztlaWkbJJmUdkf7CJMAFQk5p2bEWYRKmoK1u2a2u.jpg: ⛓️‍💥 An exception occurred while downloading vgg_face_weights.h5 from https://github.com/serengil/deepface_models/releases/download/v1.0/vgg_face_weights.h5. Consider downloading it manually to C:\Users\LENOVO\.deepface\weights\vgg_face_weights.h5.
+Matched files: []
+END FACE SEARCH
+========================================
+========================================
+START FACE SEARCH
+Selfie path: C:\xampp\htdocs\photofinder\storage\app/public/selfies/NaUMXgd7cql2bLJMKwBKIsffSs9ukgcAXB2dKyRa.jpg
+Folder path: C:\xampp\htdocs\photofinder\storage\app/public/events/5/photos
+Event ID: 5
+Total image files checked: 15
+Files: ['0vbi5lb0wFhDmhZwJ1d3r1Qx9o0ENqXKcfjyHApl.jpg', '1hThUz3j3j3MgCtGDZF7sSuEmtvzE8exi8YYqQW7.jpg', '46BLX1NtSS3seJrWS0wihrgXENzGqiH9FpGr2qsD.jpg', 'btC56gFOMx6Cc8Kc1YsaCuPlrbhCDFSansdXYHLY.jpg', 'BUUHPLXrMxs3hqfpq3UpaxPHrMf4dP8Dj5SaUBW2.jpg', 'GJLvbn1VfBmqxFDOeSNg8EzB2yPfZ1VaQTJZO78u.jpg', 'gXEFWkXUkmNCoS9tyhJfhFsM36mEGKa7WlZKHvfO.jpg', 'HSd1IDTM7E66z8mzvpcBTAbTm9NIi6jDhpAQNdgo.jpg', 'LeJlq8ycyzUsI2k0gCPDO1r6MZJv90GX2gQ45596.jpg', 'mffT7Eb4UT70FaonQl2XubqnH2KwLfRA6SDGh0qO.jpg', 'nYBJH4YqckoB7mg5JIOaZQfkoEIU4hbVau2SzjWZ.jpg', 'tDse8aDVyH1rxfXBTknJ9Z2O3WToga50HwnzZ25Z.jpg', 'xcvzssNfgjBOoMR0MmdmDcIC138kucZeR5VJk69z.jpg', 'yLde4nDqCOAbrbJkcPk9ZgI00klRSNRu6EzRZW4p.jpg', 'ztlaWkbJJmUdkf7CJMAFQk5p2bEWYRKmoK1u2a2u.jpg']
+----------------------------------------
+Checking file: 0vbi5lb0wFhDmhZwJ1d3r1Qx9o0ENqXKcfjyHApl.jpg
+ERROR checking 0vbi5lb0wFhDmhZwJ1d3r1Qx9o0ENqXKcfjyHApl.jpg: ⛓️‍💥 An exception occurred while downloading vgg_face_weights.h5 from https://github.com/serengil/deepface_models/releases/download/v1.0/vgg_face_weights.h5. Consider downloading it manually to C:\Users\LENOVO\.deepface\weights\vgg_face_weights.h5.
+----------------------------------------
+Checking file: 1hThUz3j3j3MgCtGDZF7sSuEmtvzE8exi8YYqQW7.jpg
+ERROR checking 1hThUz3j3j3MgCtGDZF7sSuEmtvzE8exi8YYqQW7.jpg: ⛓️‍💥 An exception occurred while downloading vgg_face_weights.h5 from https://github.com/serengil/deepface_models/releases/download/v1.0/vgg_face_weights.h5. Consider downloading it manually to C:\Users\LENOVO\.deepface\weights\vgg_face_weights.h5.
+----------------------------------------
+Checking file: 46BLX1NtSS3seJrWS0wihrgXENzGqiH9FpGr2qsD.jpg
+ERROR checking 46BLX1NtSS3seJrWS0wihrgXENzGqiH9FpGr2qsD.jpg: ⛓️‍💥 An exception occurred while downloading vgg_face_weights.h5 from https://github.com/serengil/deepface_models/releases/download/v1.0/vgg_face_weights.h5. Consider downloading it manually to C:\Users\LENOVO\.deepface\weights\vgg_face_weights.h5.
+----------------------------------------
+Checking file: btC56gFOMx6Cc8Kc1YsaCuPlrbhCDFSansdXYHLY.jpg
+ERROR checking btC56gFOMx6Cc8Kc1YsaCuPlrbhCDFSansdXYHLY.jpg: ⛓️‍💥 An exception occurred while downloading vgg_face_weights.h5 from https://github.com/serengil/deepface_models/releases/download/v1.0/vgg_face_weights.h5. Consider downloading it manually to C:\Users\LENOVO\.deepface\weights\vgg_face_weights.h5.
+----------------------------------------
+Checking file: BUUHPLXrMxs3hqfpq3UpaxPHrMf4dP8Dj5SaUBW2.jpg
+ERROR checking BUUHPLXrMxs3hqfpq3UpaxPHrMf4dP8Dj5SaUBW2.jpg: ⛓️‍💥 An exception occurred while downloading vgg_face_weights.h5 from https://github.com/serengil/deepface_models/releases/download/v1.0/vgg_face_weights.h5. Consider downloading it manually to C:\Users\LENOVO\.deepface\weights\vgg_face_weights.h5.
+----------------------------------------
+Checking file: GJLvbn1VfBmqxFDOeSNg8EzB2yPfZ1VaQTJZO78u.jpg
+ERROR checking GJLvbn1VfBmqxFDOeSNg8EzB2yPfZ1VaQTJZO78u.jpg: ⛓️‍💥 An exception occurred while downloading vgg_face_weights.h5 from https://github.com/serengil/deepface_models/releases/download/v1.0/vgg_face_weights.h5. Consider downloading it manually to C:\Users\LENOVO\.deepface\weights\vgg_face_weights.h5.
+----------------------------------------
+Checking file: gXEFWkXUkmNCoS9tyhJfhFsM36mEGKa7WlZKHvfO.jpg
+ERROR checking gXEFWkXUkmNCoS9tyhJfhFsM36mEGKa7WlZKHvfO.jpg: ⛓️‍💥 An exception occurred while downloading vgg_face_weights.h5 from https://github.com/serengil/deepface_models/releases/download/v1.0/vgg_face_weights.h5. Consider downloading it manually to C:\Users\LENOVO\.deepface\weights\vgg_face_weights.h5.
+----------------------------------------
+Checking file: HSd1IDTM7E66z8mzvpcBTAbTm9NIi6jDhpAQNdgo.jpg
+ERROR checking HSd1IDTM7E66z8mzvpcBTAbTm9NIi6jDhpAQNdgo.jpg: ⛓️‍💥 An exception occurred while downloading vgg_face_weights.h5 from https://github.com/serengil/deepface_models/releases/download/v1.0/vgg_face_weights.h5. Consider downloading it manually to C:\Users\LENOVO\.deepface\weights\vgg_face_weights.h5.
+----------------------------------------
+Checking file: LeJlq8ycyzUsI2k0gCPDO1r6MZJv90GX2gQ45596.jpg
+ERROR checking LeJlq8ycyzUsI2k0gCPDO1r6MZJv90GX2gQ45596.jpg: ⛓️‍💥 An exception occurred while downloading vgg_face_weights.h5 from https://github.com/serengil/deepface_models/releases/download/v1.0/vgg_face_weights.h5. Consider downloading it manually to C:\Users\LENOVO\.deepface\weights\vgg_face_weights.h5.
+----------------------------------------
+Checking file: mffT7Eb4UT70FaonQl2XubqnH2KwLfRA6SDGh0qO.jpg
+ERROR checking mffT7Eb4UT70FaonQl2XubqnH2KwLfRA6SDGh0qO.jpg: ⛓️‍💥 An exception occurred while downloading vgg_face_weights.h5 from https://github.com/serengil/deepface_models/releases/download/v1.0/vgg_face_weights.h5. Consider downloading it manually to C:\Users\LENOVO\.deepface\weights\vgg_face_weights.h5.
+----------------------------------------
+Checking file: nYBJH4YqckoB7mg5JIOaZQfkoEIU4hbVau2SzjWZ.jpg
+ERROR checking nYBJH4YqckoB7mg5JIOaZQfkoEIU4hbVau2SzjWZ.jpg: ⛓️‍💥 An exception occurred while downloading vgg_face_weights.h5 from https://github.com/serengil/deepface_models/releases/download/v1.0/vgg_face_weights.h5. Consider downloading it manually to C:\Users\LENOVO\.deepface\weights\vgg_face_weights.h5.
+----------------------------------------
+Checking file: tDse8aDVyH1rxfXBTknJ9Z2O3WToga50HwnzZ25Z.jpg
+ERROR checking tDse8aDVyH1rxfXBTknJ9Z2O3WToga50HwnzZ25Z.jpg: ⛓️‍💥 An exception occurred while downloading vgg_face_weights.h5 from https://github.com/serengil/deepface_models/releases/download/v1.0/vgg_face_weights.h5. Consider downloading it manually to C:\Users\LENOVO\.deepface\weights\vgg_face_weights.h5.
+----------------------------------------
+Checking file: xcvzssNfgjBOoMR0MmdmDcIC138kucZeR5VJk69z.jpg
+ERROR checking xcvzssNfgjBOoMR0MmdmDcIC138kucZeR5VJk69z.jpg: ⛓️‍💥 An exception occurred while downloading vgg_face_weights.h5 from https://github.com/serengil/deepface_models/releases/download/v1.0/vgg_face_weights.h5. Consider downloading it manually to C:\Users\LENOVO\.deepface\weights\vgg_face_weights.h5.
+----------------------------------------
+Checking file: yLde4nDqCOAbrbJkcPk9ZgI00klRSNRu6EzRZW4p.jpg
+ERROR checking yLde4nDqCOAbrbJkcPk9ZgI00klRSNRu6EzRZW4p.jpg: ⛓️‍💥 An exception occurred while downloading vgg_face_weights.h5 from https://github.com/serengil/deepface_models/releases/download/v1.0/vgg_face_weights.h5. Consider downloading it manually to C:\Users\LENOVO\.deepface\weights\vgg_face_weights.h5.
+----------------------------------------
+Checking file: ztlaWkbJJmUdkf7CJMAFQk5p2bEWYRKmoK1u2a2u.jpg
+ERROR checking ztlaWkbJJmUdkf7CJMAFQk5p2bEWYRKmoK1u2a2u.jpg: ⛓️‍💥 An exception occurred while downloading vgg_face_weights.h5 from https://github.com/serengil/deepface_models/releases/download/v1.0/vgg_face_weights.h5. Consider downloading it manually to C:\Users\LENOVO\.deepface\weights\vgg_face_weights.h5.
+Matched files: []
+END FACE SEARCH
+========================================
+========================================
+START FACE SEARCH
+Selfie path: C:\xampp\htdocs\photofinder\storage\app/public/selfies/iCpJShqhtv9wQgFk38KjCiz5oEaXO62DwgqpFgsa.jpg
+Folder path: C:\xampp\htdocs\photofinder\storage\app/public/events/3/photos
+Event ID: 3
+Total image files checked: 3
+Files: ['5Uch67qUUxnihBO9U3DD5WJzH3femspFL5551bJM.jpg', 'lWisGXe73RdlZ3lDgAZ9oWvAPyaAlYP7Wcv0B4UN.jpg', 'RvdSB7KDPlCWla21Xq1bj5obIQW8aDpF7T0MjlH1.jpg']
+----------------------------------------
+Checking file: 5Uch67qUUxnihBO9U3DD5WJzH3femspFL5551bJM.jpg
+Verified: True
+Distance: 0.616403
+Threshold: 0.68
+MATCHED: events/3/photos/5Uch67qUUxnihBO9U3DD5WJzH3femspFL5551bJM.jpg
+----------------------------------------
+Checking file: lWisGXe73RdlZ3lDgAZ9oWvAPyaAlYP7Wcv0B4UN.jpg
+Verified: True
+Distance: 0.0
+Threshold: 0.68
+MATCHED: events/3/photos/lWisGXe73RdlZ3lDgAZ9oWvAPyaAlYP7Wcv0B4UN.jpg
+----------------------------------------
+Checking file: RvdSB7KDPlCWla21Xq1bj5obIQW8aDpF7T0MjlH1.jpg
+Verified: True
+Distance: 0.154863
+Threshold: 0.68
+MATCHED: events/3/photos/RvdSB7KDPlCWla21Xq1bj5obIQW8aDpF7T0MjlH1.jpg
+Matched files: ["events/3/photos/5Uch67qUUxnihBO9U3DD5WJzH3femspFL5551bJM.jpg", "events/3/photos/lWisGXe73RdlZ3lDgAZ9oWvAPyaAlYP7Wcv0B4UN.jpg", "events/3/photos/RvdSB7KDPlCWla21Xq1bj5obIQW8aDpF7T0MjlH1.jpg"]
+END FACE SEARCH
+========================================
+========================================
+START FACE SEARCH
+Selfie path: C:\xampp\htdocs\photofinder\storage\app/public/selfies/iYfF9tEIQsxncq7W1ZeClczaEpbT1wgRWzPsvSug.jpg
+Folder path: C:\xampp\htdocs\photofinder\storage\app/public/events/3/photos
+Event ID: 3
+Total image files checked: 3
+Files: ['5Uch67qUUxnihBO9U3DD5WJzH3femspFL5551bJM.jpg', 'lWisGXe73RdlZ3lDgAZ9oWvAPyaAlYP7Wcv0B4UN.jpg', 'RvdSB7KDPlCWla21Xq1bj5obIQW8aDpF7T0MjlH1.jpg']
+----------------------------------------
+Checking file: 5Uch67qUUxnihBO9U3DD5WJzH3femspFL5551bJM.jpg
+Verified: True
+Distance: 0.616403
+Threshold: 0.68
+MATCHED: events/3/photos/5Uch67qUUxnihBO9U3DD5WJzH3femspFL5551bJM.jpg
+----------------------------------------
+Checking file: lWisGXe73RdlZ3lDgAZ9oWvAPyaAlYP7Wcv0B4UN.jpg
+Verified: True
+Distance: 0.0
+Threshold: 0.68
+MATCHED: events/3/photos/lWisGXe73RdlZ3lDgAZ9oWvAPyaAlYP7Wcv0B4UN.jpg
+----------------------------------------
+Checking file: RvdSB7KDPlCWla21Xq1bj5obIQW8aDpF7T0MjlH1.jpg
+Verified: True
+Distance: 0.154863
+Threshold: 0.68
+MATCHED: events/3/photos/RvdSB7KDPlCWla21Xq1bj5obIQW8aDpF7T0MjlH1.jpg
+Matched files: ["events/3/photos/5Uch67qUUxnihBO9U3DD5WJzH3femspFL5551bJM.jpg", "events/3/photos/lWisGXe73RdlZ3lDgAZ9oWvAPyaAlYP7Wcv0B4UN.jpg", "events/3/photos/RvdSB7KDPlCWla21Xq1bj5obIQW8aDpF7T0MjlH1.jpg"]
+END FACE SEARCH
+========================================
+========================================
+START FACE SEARCH
+Selfie path: C:\xampp\htdocs\photofinder\storage\app/public/selfies/4PXsgou4JaFaRzskvnjHqmjy4nvs8hdwmPC3erEi.jpg
+Folder path: C:\xampp\htdocs\photofinder\storage\app/public/events/3/photos
+Event ID: 3
+Total image files checked: 3
+Files: ['5Uch67qUUxnihBO9U3DD5WJzH3femspFL5551bJM.jpg', 'lWisGXe73RdlZ3lDgAZ9oWvAPyaAlYP7Wcv0B4UN.jpg', 'RvdSB7KDPlCWla21Xq1bj5obIQW8aDpF7T0MjlH1.jpg']
+----------------------------------------
+Checking file: 5Uch67qUUxnihBO9U3DD5WJzH3femspFL5551bJM.jpg
+Verified: True
+Distance: 0.0
+Threshold: 0.68
+MATCHED: events/3/photos/5Uch67qUUxnihBO9U3DD5WJzH3femspFL5551bJM.jpg
+----------------------------------------
+Checking file: lWisGXe73RdlZ3lDgAZ9oWvAPyaAlYP7Wcv0B4UN.jpg
+Verified: True
+Distance: 0.616403
+Threshold: 0.68
+MATCHED: events/3/photos/lWisGXe73RdlZ3lDgAZ9oWvAPyaAlYP7Wcv0B4UN.jpg
+----------------------------------------
+Checking file: RvdSB7KDPlCWla21Xq1bj5obIQW8aDpF7T0MjlH1.jpg
+Verified: True
+Distance: 0.658018
+Threshold: 0.68
+MATCHED: events/3/photos/RvdSB7KDPlCWla21Xq1bj5obIQW8aDpF7T0MjlH1.jpg
+Matched files: ["events/3/photos/5Uch67qUUxnihBO9U3DD5WJzH3femspFL5551bJM.jpg", "events/3/photos/lWisGXe73RdlZ3lDgAZ9oWvAPyaAlYP7Wcv0B4UN.jpg", "events/3/photos/RvdSB7KDPlCWla21Xq1bj5obIQW8aDpF7T0MjlH1.jpg"]
+END FACE SEARCH
+========================================
+========================================
+START FACE SEARCH
+Selfie path: C:\xampp\htdocs\photofinder\storage\app/public/selfies/Qw6fBKxxsZFMKW6ymmzbPJBFOtklFBkyB32ask5r.jpg
+Folder path: C:\xampp\htdocs\photofinder\storage\app/public/events/3/photos
+Event ID: 3
+Total image files checked: 3
+Files: ['5Uch67qUUxnihBO9U3DD5WJzH3femspFL5551bJM.jpg', 'lWisGXe73RdlZ3lDgAZ9oWvAPyaAlYP7Wcv0B4UN.jpg', 'RvdSB7KDPlCWla21Xq1bj5obIQW8aDpF7T0MjlH1.jpg']
+----------------------------------------
+Checking file: 5Uch67qUUxnihBO9U3DD5WJzH3femspFL5551bJM.jpg
+Verified: True
+Distance: 0.616403
+Threshold: 0.68
+MATCHED: events/3/photos/5Uch67qUUxnihBO9U3DD5WJzH3femspFL5551bJM.jpg
+----------------------------------------
+Checking file: lWisGXe73RdlZ3lDgAZ9oWvAPyaAlYP7Wcv0B4UN.jpg
+Verified: True
+Distance: 0.0
+Threshold: 0.68
+MATCHED: events/3/photos/lWisGXe73RdlZ3lDgAZ9oWvAPyaAlYP7Wcv0B4UN.jpg
+----------------------------------------
+Checking file: RvdSB7KDPlCWla21Xq1bj5obIQW8aDpF7T0MjlH1.jpg
+Verified: True
+Distance: 0.154863
+Threshold: 0.68
+MATCHED: events/3/photos/RvdSB7KDPlCWla21Xq1bj5obIQW8aDpF7T0MjlH1.jpg
+Matched files: ["events/3/photos/5Uch67qUUxnihBO9U3DD5WJzH3femspFL5551bJM.jpg", "events/3/photos/lWisGXe73RdlZ3lDgAZ9oWvAPyaAlYP7Wcv0B4UN.jpg", "events/3/photos/RvdSB7KDPlCWla21Xq1bj5obIQW8aDpF7T0MjlH1.jpg"]
+END FACE SEARCH
+========================================
+========================================
+START FACE SEARCH
+Selfie path: C:\xampp\htdocs\photofinder\storage\app/public/selfies/Plu2hfHO7sIo7NQWTfZGhzvaVpsdRWmeM3xgkhlt.jpg
+Folder path: C:\xampp\htdocs\photofinder\storage\app/public/events/3/photos
+Event ID: 3
+Total image files checked: 3
+----------------------------------------
+Checking file: 5Uch67qUUxnihBO9U3DD5WJzH3femspFL5551bJM.jpg
+Verified: True
+Distance: 0.616403
+Threshold: 0.68
+NOT MATCHED
+----------------------------------------
+Checking file: lWisGXe73RdlZ3lDgAZ9oWvAPyaAlYP7Wcv0B4UN.jpg
+Verified: True
+Distance: 0.0
+Threshold: 0.68
+MATCHED: events/3/photos/lWisGXe73RdlZ3lDgAZ9oWvAPyaAlYP7Wcv0B4UN.jpg
+----------------------------------------
+Checking file: RvdSB7KDPlCWla21Xq1bj5obIQW8aDpF7T0MjlH1.jpg
+Verified: True
+Distance: 0.154863
+Threshold: 0.68
+MATCHED: events/3/photos/RvdSB7KDPlCWla21Xq1bj5obIQW8aDpF7T0MjlH1.jpg
+Matched files: ["events/3/photos/lWisGXe73RdlZ3lDgAZ9oWvAPyaAlYP7Wcv0B4UN.jpg", "events/3/photos/RvdSB7KDPlCWla21Xq1bj5obIQW8aDpF7T0MjlH1.jpg"]
+END FACE SEARCH
+========================================
+========================================
+START FACE SEARCH
+Selfie path: C:\xampp\htdocs\photofinder\storage\app/public/selfies/SPZVkA8cqJOfe3XBuFgmKnKHstEi6v1EBWLKOp5W.jpg
+Folder path: C:\xampp\htdocs\photofinder\storage\app/public/events/3/photos
+Event ID: 3
+Total image files checked: 3
+----------------------------------------
+Checking file: 5Uch67qUUxnihBO9U3DD5WJzH3femspFL5551bJM.jpg
+Verified: True
+Distance: 0.0
+Threshold: 0.68
+MATCHED: events/3/photos/5Uch67qUUxnihBO9U3DD5WJzH3femspFL5551bJM.jpg
+----------------------------------------
+Checking file: lWisGXe73RdlZ3lDgAZ9oWvAPyaAlYP7Wcv0B4UN.jpg
+Verified: True
+Distance: 0.616403
+Threshold: 0.68
+NOT MATCHED
+----------------------------------------
+Checking file: RvdSB7KDPlCWla21Xq1bj5obIQW8aDpF7T0MjlH1.jpg
+Verified: True
+Distance: 0.658018
+Threshold: 0.68
+NOT MATCHED
+Matched files: ["events/3/photos/5Uch67qUUxnihBO9U3DD5WJzH3femspFL5551bJM.jpg"]
+END FACE SEARCH
+========================================
+========================================
+START FACE SEARCH - FACENET512
+Selfie path: C:\xampp\htdocs\photofinder\storage\app/public/selfies/DbEiHYXiCuj8XD2iDc4pvzYGrPGhkPHIryNx45mA.jpg
+Folder path: C:\xampp\htdocs\photofinder\storage\app/public/events/3/photos
+Event ID: 3
+Total image files checked: 3
+----------------------------------------
+Checking file: 5Uch67qUUxnihBO9U3DD5WJzH3femspFL5551bJM.jpg
+ERROR checking 5Uch67qUUxnihBO9U3DD5WJzH3femspFL5551bJM.jpg: ⛓️‍💥 An exception occurred while downloading facenet512_weights.h5 from https://github.com/serengil/deepface_models/releases/download/v1.0/facenet512_weights.h5. Consider downloading it manually to C:\Users\LENOVO\.deepface\weights\facenet512_weights.h5.
+----------------------------------------
+Checking file: lWisGXe73RdlZ3lDgAZ9oWvAPyaAlYP7Wcv0B4UN.jpg
+ERROR checking lWisGXe73RdlZ3lDgAZ9oWvAPyaAlYP7Wcv0B4UN.jpg: ⛓️‍💥 An exception occurred while downloading facenet512_weights.h5 from https://github.com/serengil/deepface_models/releases/download/v1.0/facenet512_weights.h5. Consider downloading it manually to C:\Users\LENOVO\.deepface\weights\facenet512_weights.h5.
+----------------------------------------
+Checking file: RvdSB7KDPlCWla21Xq1bj5obIQW8aDpF7T0MjlH1.jpg
+ERROR checking RvdSB7KDPlCWla21Xq1bj5obIQW8aDpF7T0MjlH1.jpg: ⛓️‍💥 An exception occurred while downloading facenet512_weights.h5 from https://github.com/serengil/deepface_models/releases/download/v1.0/facenet512_weights.h5. Consider downloading it manually to C:\Users\LENOVO\.deepface\weights\facenet512_weights.h5.
+Matched files: []
+END FACE SEARCH
+========================================
+========================================
+START FACE SEARCH - FACENET512
+Selfie path: C:\xampp\htdocs\photofinder\storage\app/public/selfies/cJ0VcuJ2B4AvZElmfzv8PZqaeVj25w8UgroocTNl.jpg
+Folder path: C:\xampp\htdocs\photofinder\storage\app/public/events/3/photos
+Event ID: 3
+Total image files checked: 3
+----------------------------------------
+Checking file: 5Uch67qUUxnihBO9U3DD5WJzH3femspFL5551bJM.jpg
+ERROR checking 5Uch67qUUxnihBO9U3DD5WJzH3femspFL5551bJM.jpg: ⛓️‍💥 An exception occurred while downloading facenet512_weights.h5 from https://github.com/serengil/deepface_models/releases/download/v1.0/facenet512_weights.h5. Consider downloading it manually to C:\Users\LENOVO\.deepface\weights\facenet512_weights.h5.
+----------------------------------------
+Checking file: lWisGXe73RdlZ3lDgAZ9oWvAPyaAlYP7Wcv0B4UN.jpg
+ERROR checking lWisGXe73RdlZ3lDgAZ9oWvAPyaAlYP7Wcv0B4UN.jpg: ⛓️‍💥 An exception occurred while downloading facenet512_weights.h5 from https://github.com/serengil/deepface_models/releases/download/v1.0/facenet512_weights.h5. Consider downloading it manually to C:\Users\LENOVO\.deepface\weights\facenet512_weights.h5.
+----------------------------------------
+Checking file: RvdSB7KDPlCWla21Xq1bj5obIQW8aDpF7T0MjlH1.jpg
+ERROR checking RvdSB7KDPlCWla21Xq1bj5obIQW8aDpF7T0MjlH1.jpg: ⛓️‍💥 An exception occurred while downloading facenet512_weights.h5 from https://github.com/serengil/deepface_models/releases/download/v1.0/facenet512_weights.h5. Consider downloading it manually to C:\Users\LENOVO\.deepface\weights\facenet512_weights.h5.
+Matched files: []
+END FACE SEARCH
+========================================
+========================================
+START FACE SEARCH - FACENET512
+Selfie path: C:\xampp\htdocs\photofinder\storage\app/public/selfies/BjEytL8SoFwOYxljerIaEFUzVdm91SLbyquK4fMZ.jpg
+Folder path: C:\xampp\htdocs\photofinder\storage\app/public/events/3/photos
+Event ID: 3
+Total image files checked: 3
+----------------------------------------
+Checking file: 5Uch67qUUxnihBO9U3DD5WJzH3femspFL5551bJM.jpg
+ERROR checking 5Uch67qUUxnihBO9U3DD5WJzH3femspFL5551bJM.jpg: ⛓️‍💥 An exception occurred while downloading facenet512_weights.h5 from https://github.com/serengil/deepface_models/releases/download/v1.0/facenet512_weights.h5. Consider downloading it manually to C:\Users\LENOVO\.deepface\weights\facenet512_weights.h5.
+----------------------------------------
+Checking file: lWisGXe73RdlZ3lDgAZ9oWvAPyaAlYP7Wcv0B4UN.jpg
+ERROR checking lWisGXe73RdlZ3lDgAZ9oWvAPyaAlYP7Wcv0B4UN.jpg: ⛓️‍💥 An exception occurred while downloading facenet512_weights.h5 from https://github.com/serengil/deepface_models/releases/download/v1.0/facenet512_weights.h5. Consider downloading it manually to C:\Users\LENOVO\.deepface\weights\facenet512_weights.h5.
+----------------------------------------
+Checking file: RvdSB7KDPlCWla21Xq1bj5obIQW8aDpF7T0MjlH1.jpg
+ERROR checking RvdSB7KDPlCWla21Xq1bj5obIQW8aDpF7T0MjlH1.jpg: ⛓️‍💥 An exception occurred while downloading facenet512_weights.h5 from https://github.com/serengil/deepface_models/releases/download/v1.0/facenet512_weights.h5. Consider downloading it manually to C:\Users\LENOVO\.deepface\weights\facenet512_weights.h5.
+Matched files: []
+END FACE SEARCH
+========================================
+========================================
+START FACE SEARCH - FACENET512
+Selfie path: C:\xampp\htdocs\photofinder\storage\app/public/selfies/iVao2aVa1MHha0PjrBq3gMIKZRQKIEtYxEFb51sW.jpg
+Folder path: C:\xampp\htdocs\photofinder\storage\app/public/events/3/photos
+Event ID: 3
+Total image files checked: 3
+----------------------------------------
+Checking file: 5Uch67qUUxnihBO9U3DD5WJzH3femspFL5551bJM.jpg
+ERROR checking 5Uch67qUUxnihBO9U3DD5WJzH3femspFL5551bJM.jpg: ⛓️‍💥 An exception occurred while downloading facenet512_weights.h5 from https://github.com/serengil/deepface_models/releases/download/v1.0/facenet512_weights.h5. Consider downloading it manually to C:\Users\LENOVO\.deepface\weights\facenet512_weights.h5.
+----------------------------------------
+Checking file: lWisGXe73RdlZ3lDgAZ9oWvAPyaAlYP7Wcv0B4UN.jpg
+ERROR checking lWisGXe73RdlZ3lDgAZ9oWvAPyaAlYP7Wcv0B4UN.jpg: ⛓️‍💥 An exception occurred while downloading facenet512_weights.h5 from https://github.com/serengil/deepface_models/releases/download/v1.0/facenet512_weights.h5. Consider downloading it manually to C:\Users\LENOVO\.deepface\weights\facenet512_weights.h5.
+----------------------------------------
+Checking file: RvdSB7KDPlCWla21Xq1bj5obIQW8aDpF7T0MjlH1.jpg
+ERROR checking RvdSB7KDPlCWla21Xq1bj5obIQW8aDpF7T0MjlH1.jpg: ⛓️‍💥 An exception occurred while downloading facenet512_weights.h5 from https://github.com/serengil/deepface_models/releases/download/v1.0/facenet512_weights.h5. Consider downloading it manually to C:\Users\LENOVO\.deepface\weights\facenet512_weights.h5.
+Matched files: []
+END FACE SEARCH
+========================================
+========================================
+START FACE SEARCH - FACENET512
+Selfie path: C:\xampp\htdocs\photofinder\storage\app/public/selfies/6q3f2rqoerU5iucuy2GyfC503CRavaZKSXDlCjyV.jpg
+Folder path: C:\xampp\htdocs\photofinder\storage\app/public/events/3/photos
+Event ID: 3
+Total image files checked: 3
+----------------------------------------
+Checking file: 5Uch67qUUxnihBO9U3DD5WJzH3femspFL5551bJM.jpg
+ERROR checking 5Uch67qUUxnihBO9U3DD5WJzH3femspFL5551bJM.jpg: ⛓️‍💥 An exception occurred while downloading facenet512_weights.h5 from https://github.com/serengil/deepface_models/releases/download/v1.0/facenet512_weights.h5. Consider downloading it manually to C:\Users\LENOVO\.deepface\weights\facenet512_weights.h5.
+----------------------------------------
+Checking file: lWisGXe73RdlZ3lDgAZ9oWvAPyaAlYP7Wcv0B4UN.jpg
+ERROR checking lWisGXe73RdlZ3lDgAZ9oWvAPyaAlYP7Wcv0B4UN.jpg: ⛓️‍💥 An exception occurred while downloading facenet512_weights.h5 from https://github.com/serengil/deepface_models/releases/download/v1.0/facenet512_weights.h5. Consider downloading it manually to C:\Users\LENOVO\.deepface\weights\facenet512_weights.h5.
+----------------------------------------
+Checking file: RvdSB7KDPlCWla21Xq1bj5obIQW8aDpF7T0MjlH1.jpg
+ERROR checking RvdSB7KDPlCWla21Xq1bj5obIQW8aDpF7T0MjlH1.jpg: ⛓️‍💥 An exception occurred while downloading facenet512_weights.h5 from https://github.com/serengil/deepface_models/releases/download/v1.0/facenet512_weights.h5. Consider downloading it manually to C:\Users\LENOVO\.deepface\weights\facenet512_weights.h5.
+Matched files: []
+END FACE SEARCH
+========================================
+========================================
+START FACE SEARCH - FACENET512
+Selfie path: C:\xampp\htdocs\photofinder\storage\app/public/selfies/T1tqdz2he34jwOMeWFNQ3hV7oxZq2mBeQL3nqgBa.jpg
+Folder path: C:\xampp\htdocs\photofinder\storage\app/public/events/3/photos
+Event ID: 3
+Total image files checked: 3
+----------------------------------------
+Checking file: 5Uch67qUUxnihBO9U3DD5WJzH3femspFL5551bJM.jpg
+ERROR checking 5Uch67qUUxnihBO9U3DD5WJzH3femspFL5551bJM.jpg: ⛓️‍💥 An exception occurred while downloading facenet512_weights.h5 from https://github.com/serengil/deepface_models/releases/download/v1.0/facenet512_weights.h5. Consider downloading it manually to C:\Users\LENOVO\.deepface\weights\facenet512_weights.h5.
+----------------------------------------
+Checking file: lWisGXe73RdlZ3lDgAZ9oWvAPyaAlYP7Wcv0B4UN.jpg
+ERROR checking lWisGXe73RdlZ3lDgAZ9oWvAPyaAlYP7Wcv0B4UN.jpg: ⛓️‍💥 An exception occurred while downloading facenet512_weights.h5 from https://github.com/serengil/deepface_models/releases/download/v1.0/facenet512_weights.h5. Consider downloading it manually to C:\Users\LENOVO\.deepface\weights\facenet512_weights.h5.
+----------------------------------------
+Checking file: RvdSB7KDPlCWla21Xq1bj5obIQW8aDpF7T0MjlH1.jpg
+ERROR checking RvdSB7KDPlCWla21Xq1bj5obIQW8aDpF7T0MjlH1.jpg: ⛓️‍💥 An exception occurred while downloading facenet512_weights.h5 from https://github.com/serengil/deepface_models/releases/download/v1.0/facenet512_weights.h5. Consider downloading it manually to C:\Users\LENOVO\.deepface\weights\facenet512_weights.h5.
+Matched files: []
+END FACE SEARCH
+========================================
+========================================
+START FACE SEARCH - VGG FACE BALANCED
+Selfie path: C:\xampp\htdocs\photofinder\storage\app/public/selfies/617L6hOWOdcMgG8e6WMSGerQCqkqVTn7tKBmPjRQ.jpg
+Folder path: C:\xampp\htdocs\photofinder\storage\app/public/events/3/photos
+Event ID: 3
+Total image files checked: 3
+Files: ['5Uch67qUUxnihBO9U3DD5WJzH3femspFL5551bJM.jpg', 'lWisGXe73RdlZ3lDgAZ9oWvAPyaAlYP7Wcv0B4UN.jpg', 'RvdSB7KDPlCWla21Xq1bj5obIQW8aDpF7T0MjlH1.jpg']
+----------------------------------------
+Checking file: 5Uch67qUUxnihBO9U3DD5WJzH3femspFL5551bJM.jpg
+Photo path: C:\xampp\htdocs\photofinder\storage\app/public/events/3/photos\5Uch67qUUxnihBO9U3DD5WJzH3femspFL5551bJM.jpg
+Verified: True
+Distance: 0.0
+Threshold: 0.68
+MATCHED: events/3/photos/5Uch67qUUxnihBO9U3DD5WJzH3femspFL5551bJM.jpg
+----------------------------------------
+Checking file: lWisGXe73RdlZ3lDgAZ9oWvAPyaAlYP7Wcv0B4UN.jpg
+Photo path: C:\xampp\htdocs\photofinder\storage\app/public/events/3/photos\lWisGXe73RdlZ3lDgAZ9oWvAPyaAlYP7Wcv0B4UN.jpg
+Verified: True
+Distance: 0.616403
+Threshold: 0.68
+NOT MATCHED
+----------------------------------------
+Checking file: RvdSB7KDPlCWla21Xq1bj5obIQW8aDpF7T0MjlH1.jpg
+Photo path: C:\xampp\htdocs\photofinder\storage\app/public/events/3/photos\RvdSB7KDPlCWla21Xq1bj5obIQW8aDpF7T0MjlH1.jpg
+Verified: True
+Distance: 0.658018
+Threshold: 0.68
+NOT MATCHED
+Matched files: ["events/3/photos/5Uch67qUUxnihBO9U3DD5WJzH3femspFL5551bJM.jpg"]
+END FACE SEARCH
+========================================
+========================================
+START FACE SEARCH - VGG FACE BALANCED
+Selfie path: C:\xampp\htdocs\photofinder\storage\app/public/selfies/guoj6RlbLhmgHmZPsmpggAQcUEVldOocPYxAvqgq.jpg
+Folder path: C:\xampp\htdocs\photofinder\storage\app/public/events/3/photos
+Event ID: 3
+Total image files checked: 4
+Files: ['5Uch67qUUxnihBO9U3DD5WJzH3femspFL5551bJM.jpg', 'arF2VmHMs8HfQJfzdjvzmto5SA8Aw6lFpWWUjIHS.jpg', 'lWisGXe73RdlZ3lDgAZ9oWvAPyaAlYP7Wcv0B4UN.jpg', 'RvdSB7KDPlCWla21Xq1bj5obIQW8aDpF7T0MjlH1.jpg']
+----------------------------------------
+Checking file: 5Uch67qUUxnihBO9U3DD5WJzH3femspFL5551bJM.jpg
+Photo path: C:\xampp\htdocs\photofinder\storage\app/public/events/3/photos\5Uch67qUUxnihBO9U3DD5WJzH3femspFL5551bJM.jpg
+Verified: False
+Distance: 0.903007
+Threshold: 0.68
+NOT MATCHED
+----------------------------------------
+Checking file: arF2VmHMs8HfQJfzdjvzmto5SA8Aw6lFpWWUjIHS.jpg
+Photo path: C:\xampp\htdocs\photofinder\storage\app/public/events/3/photos\arF2VmHMs8HfQJfzdjvzmto5SA8Aw6lFpWWUjIHS.jpg
+Verified: True
+Distance: -0.0
+Threshold: 0.68
+MATCHED: events/3/photos/arF2VmHMs8HfQJfzdjvzmto5SA8Aw6lFpWWUjIHS.jpg
+----------------------------------------
+Checking file: lWisGXe73RdlZ3lDgAZ9oWvAPyaAlYP7Wcv0B4UN.jpg
+Photo path: C:\xampp\htdocs\photofinder\storage\app/public/events/3/photos\lWisGXe73RdlZ3lDgAZ9oWvAPyaAlYP7Wcv0B4UN.jpg
+Verified: False
+Distance: 0.937564
+Threshold: 0.68
+NOT MATCHED
+----------------------------------------
+Checking file: RvdSB7KDPlCWla21Xq1bj5obIQW8aDpF7T0MjlH1.jpg
+Photo path: C:\xampp\htdocs\photofinder\storage\app/public/events/3/photos\RvdSB7KDPlCWla21Xq1bj5obIQW8aDpF7T0MjlH1.jpg
+Verified: False
+Distance: 0.908558
+Threshold: 0.68
+NOT MATCHED
+Matched files: ["events/3/photos/arF2VmHMs8HfQJfzdjvzmto5SA8Aw6lFpWWUjIHS.jpg"]
+END FACE SEARCH
+========================================
+========================================
+START FACE SEARCH - VGG FACE BALANCED
+Selfie path: C:\xampp\htdocs\photofinder\storage\app/public/selfies/3bywJS76BRg7og1vdq4V0FBL6nEp6Qe1WwwPzfsd.jpg
+Folder path: C:\xampp\htdocs\photofinder\storage\app/public/events/5/photos
+Event ID: 5
+Total image files checked: 15
+Files: ['0vbi5lb0wFhDmhZwJ1d3r1Qx9o0ENqXKcfjyHApl.jpg', '1hThUz3j3j3MgCtGDZF7sSuEmtvzE8exi8YYqQW7.jpg', '46BLX1NtSS3seJrWS0wihrgXENzGqiH9FpGr2qsD.jpg', 'btC56gFOMx6Cc8Kc1YsaCuPlrbhCDFSansdXYHLY.jpg', 'BUUHPLXrMxs3hqfpq3UpaxPHrMf4dP8Dj5SaUBW2.jpg', 'GJLvbn1VfBmqxFDOeSNg8EzB2yPfZ1VaQTJZO78u.jpg', 'gXEFWkXUkmNCoS9tyhJfhFsM36mEGKa7WlZKHvfO.jpg', 'HSd1IDTM7E66z8mzvpcBTAbTm9NIi6jDhpAQNdgo.jpg', 'LeJlq8ycyzUsI2k0gCPDO1r6MZJv90GX2gQ45596.jpg', 'mffT7Eb4UT70FaonQl2XubqnH2KwLfRA6SDGh0qO.jpg', 'nYBJH4YqckoB7mg5JIOaZQfkoEIU4hbVau2SzjWZ.jpg', 'tDse8aDVyH1rxfXBTknJ9Z2O3WToga50HwnzZ25Z.jpg', 'xcvzssNfgjBOoMR0MmdmDcIC138kucZeR5VJk69z.jpg', 'yLde4nDqCOAbrbJkcPk9ZgI00klRSNRu6EzRZW4p.jpg', 'ztlaWkbJJmUdkf7CJMAFQk5p2bEWYRKmoK1u2a2u.jpg']
+----------------------------------------
+Checking file: 0vbi5lb0wFhDmhZwJ1d3r1Qx9o0ENqXKcfjyHApl.jpg
+Photo path: C:\xampp\htdocs\photofinder\storage\app/public/events/5/photos\0vbi5lb0wFhDmhZwJ1d3r1Qx9o0ENqXKcfjyHApl.jpg
+Verified: False
+Distance: 0.903007
+Threshold: 0.68
+NOT MATCHED
+----------------------------------------
+Checking file: 1hThUz3j3j3MgCtGDZF7sSuEmtvzE8exi8YYqQW7.jpg
+Photo path: C:\xampp\htdocs\photofinder\storage\app/public/events/5/photos\1hThUz3j3j3MgCtGDZF7sSuEmtvzE8exi8YYqQW7.jpg
+Verified: True
+Distance: -0.0
+Threshold: 0.68
+MATCHED: events/5/photos/1hThUz3j3j3MgCtGDZF7sSuEmtvzE8exi8YYqQW7.jpg
+----------------------------------------
+Checking file: 46BLX1NtSS3seJrWS0wihrgXENzGqiH9FpGr2qsD.jpg
+Photo path: C:\xampp\htdocs\photofinder\storage\app/public/events/5/photos\46BLX1NtSS3seJrWS0wihrgXENzGqiH9FpGr2qsD.jpg
+Verified: False
+Distance: 0.908558
+Threshold: 0.68
+NOT MATCHED
+----------------------------------------
+Checking file: btC56gFOMx6Cc8Kc1YsaCuPlrbhCDFSansdXYHLY.jpg
+Photo path: C:\xampp\htdocs\photofinder\storage\app/public/events/5/photos\btC56gFOMx6Cc8Kc1YsaCuPlrbhCDFSansdXYHLY.jpg
+Verified: False
+Distance: 0.951214
+Threshold: 0.68
+NOT MATCHED
+----------------------------------------
+Checking file: BUUHPLXrMxs3hqfpq3UpaxPHrMf4dP8Dj5SaUBW2.jpg
+Photo path: C:\xampp\htdocs\photofinder\storage\app/public/events/5/photos\BUUHPLXrMxs3hqfpq3UpaxPHrMf4dP8Dj5SaUBW2.jpg
+Verified: False
+Distance: 0.951214
+Threshold: 0.68
+NOT MATCHED
+----------------------------------------
+Checking file: GJLvbn1VfBmqxFDOeSNg8EzB2yPfZ1VaQTJZO78u.jpg
+Photo path: C:\xampp\htdocs\photofinder\storage\app/public/events/5/photos\GJLvbn1VfBmqxFDOeSNg8EzB2yPfZ1VaQTJZO78u.jpg
+Verified: True
+Distance: -0.0
+Threshold: 0.68
+MATCHED: events/5/photos/GJLvbn1VfBmqxFDOeSNg8EzB2yPfZ1VaQTJZO78u.jpg
+----------------------------------------
+Checking file: gXEFWkXUkmNCoS9tyhJfhFsM36mEGKa7WlZKHvfO.jpg
+Photo path: C:\xampp\htdocs\photofinder\storage\app/public/events/5/photos\gXEFWkXUkmNCoS9tyhJfhFsM36mEGKa7WlZKHvfO.jpg
+Verified: False
+Distance: 0.951214
+Threshold: 0.68
+NOT MATCHED
+----------------------------------------
+Checking file: HSd1IDTM7E66z8mzvpcBTAbTm9NIi6jDhpAQNdgo.jpg
+Photo path: C:\xampp\htdocs\photofinder\storage\app/public/events/5/photos\HSd1IDTM7E66z8mzvpcBTAbTm9NIi6jDhpAQNdgo.jpg
+Verified: False
+Distance: 0.937564
+Threshold: 0.68
+NOT MATCHED
+----------------------------------------
+Checking file: LeJlq8ycyzUsI2k0gCPDO1r6MZJv90GX2gQ45596.jpg
+Photo path: C:\xampp\htdocs\photofinder\storage\app/public/events/5/photos\LeJlq8ycyzUsI2k0gCPDO1r6MZJv90GX2gQ45596.jpg
+Verified: False
+Distance: 0.937564
+Threshold: 0.68
+NOT MATCHED
+----------------------------------------
+Checking file: mffT7Eb4UT70FaonQl2XubqnH2KwLfRA6SDGh0qO.jpg
+Photo path: C:\xampp\htdocs\photofinder\storage\app/public/events/5/photos\mffT7Eb4UT70FaonQl2XubqnH2KwLfRA6SDGh0qO.jpg
+Verified: False
+Distance: 0.951214
+Threshold: 0.68
+NOT MATCHED
+----------------------------------------
+Checking file: nYBJH4YqckoB7mg5JIOaZQfkoEIU4hbVau2SzjWZ.jpg
+Photo path: C:\xampp\htdocs\photofinder\storage\app/public/events/5/photos\nYBJH4YqckoB7mg5JIOaZQfkoEIU4hbVau2SzjWZ.jpg
+Verified: False
+Distance: 0.908558
+Threshold: 0.68
+NOT MATCHED
+----------------------------------------
+Checking file: tDse8aDVyH1rxfXBTknJ9Z2O3WToga50HwnzZ25Z.jpg
+Photo path: C:\xampp\htdocs\photofinder\storage\app/public/events/5/photos\tDse8aDVyH1rxfXBTknJ9Z2O3WToga50HwnzZ25Z.jpg
+Verified: True
+Distance: -0.0
+Threshold: 0.68
+MATCHED: events/5/photos/tDse8aDVyH1rxfXBTknJ9Z2O3WToga50HwnzZ25Z.jpg
+----------------------------------------
+Checking file: xcvzssNfgjBOoMR0MmdmDcIC138kucZeR5VJk69z.jpg
+Photo path: C:\xampp\htdocs\photofinder\storage\app/public/events/5/photos\xcvzssNfgjBOoMR0MmdmDcIC138kucZeR5VJk69z.jpg
+Verified: False
+Distance: 0.903007
+Threshold: 0.68
+NOT MATCHED
+----------------------------------------
+Checking file: yLde4nDqCOAbrbJkcPk9ZgI00klRSNRu6EzRZW4p.jpg
+Photo path: C:\xampp\htdocs\photofinder\storage\app/public/events/5/photos\yLde4nDqCOAbrbJkcPk9ZgI00klRSNRu6EzRZW4p.jpg
+Verified: False
+Distance: 0.937564
+Threshold: 0.68
+NOT MATCHED
+----------------------------------------
+Checking file: ztlaWkbJJmUdkf7CJMAFQk5p2bEWYRKmoK1u2a2u.jpg
+Photo path: C:\xampp\htdocs\photofinder\storage\app/public/events/5/photos\ztlaWkbJJmUdkf7CJMAFQk5p2bEWYRKmoK1u2a2u.jpg
+Verified: False
+Distance: 0.951214
+Threshold: 0.68
+NOT MATCHED
+Matched files: ["events/5/photos/1hThUz3j3j3MgCtGDZF7sSuEmtvzE8exi8YYqQW7.jpg", "events/5/photos/GJLvbn1VfBmqxFDOeSNg8EzB2yPfZ1VaQTJZO78u.jpg", "events/5/photos/tDse8aDVyH1rxfXBTknJ9Z2O3WToga50HwnzZ25Z.jpg"]
+END FACE SEARCH
+========================================
